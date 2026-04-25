@@ -1,122 +1,73 @@
 ---
-title: "Execute your shoot day with CineFlow Set View"
-description: "A mobile-first shot tracker that keeps your team in sync on set — navigate shots, mark progress, and broadcast status live as you work through the day."
+title: "Execute your shoot day with Set View"
+description: "Track shot-by-shot progress on set, manage your shoot day schedule, and run the live feed so your crew always knows what's rolling and what's next."
 ---
 
-Set View is CineFlow's on-set execution mode. It strips away everything you don't need during a shoot and puts your shot list, schedule blocks, and progress tracking front and centre. Designed to work well on a phone or tablet in your hand, Set View lets you and your team move through a shoot day shot by shot without opening a laptop.
+Set View is where the production day happens in CineFlow. Once you're on set, you open the shoot day, work through your shots one by one, and mark them as complete as you go. The live feed runs alongside it so your crew and clients can follow along in real time from their own devices.
 
-## Selecting a shoot day
+## Opening Set View
 
-When you open Set View, the most recently active shoot day is loaded automatically. If you have multiple shoot days on the schedule, use the **shoot day selector** at the top of the screen to switch between them.
+From your project sidebar, select **Set View**. The page shows a list of your shoot days. Click a day to open the Set View for that day.
 
-<Steps>
-  <Step title="Open Set View">
-    Navigate to **Set View** in the project sidebar. CineFlow loads the last shoot day you were working in, or the first scheduled day if no preference has been saved.
-  </Step>
-  <Step title="Switch shoot day">
-    Tap the shoot day selector at the top of the screen. A dropdown lists all your scheduled shoot days — tap any day to load its shot order and schedule blocks.
-  </Step>
-</Steps>
+If you haven't added shoot days yet, set your project's start and end dates in **Project Settings** — CineFlow creates shoot days automatically from that date range.
 
-<Tip>
-  You can jump directly to a specific shoot day from the project search. Select the shoot day from the search results and CineFlow will open Set View with that day active.
-</Tip>
+## Working through shots on the day
 
-## Navigating shots
+The Set View shows the shots scheduled for the day in order, with the current shot highlighted. As you work through each shot:
 
-Each item in the shoot day — whether a shot or a schedule block — is displayed as a card. You move through items one at a time using the navigation controls at the bottom of the screen.
+- Click **Mark complete** (or the checkmark on the shot card) to advance to the next shot.
+- Use **On deck** to flag the next shot so crew start setting up early.
+- Add a **note** to any shot if something changed — a lens swap, a location tweak, or a safety note for post.
 
-- **Previous** — go back one item in the shoot order
-- **Next** — advance to the next item
+A **progress bar** at the top of the view shows how many shots have been completed out of the total scheduled for the day. The elapsed time counter for each rolling shot counts up automatically.
 
-The current item is displayed prominently in the centre of the screen. Shots show the scene number, shot number, lens, setup notes, and any other details from your shotlist. Schedule blocks (meals, travel, equipment changes, etc.) show the block type and notes.
+## Shot status indicators
 
-<Note>
-The navigation controls skip disabled or hidden items automatically, so your tap count always reflects the real working order of the day.
-</Note>
-
-## Marking shot status
-
-For each shot, you can set one of three execution statuses using the action buttons below the shot card:
-
-| Status | When to use |
+| Status | Meaning |
 |---|---|
-| **Not started** | Default state — the shot hasn't been attempted yet |
-| **In progress** | Camera is rolling or the setup is actively underway |
-| **Completed** | The shot is in the can and you're ready to move on |
+| **Rolling** | The camera is running — current active shot |
+| **On Deck** | Next up — crew should be setting up |
+| **Complete** | Shot is in the can |
+| **Skipped** | Shot was dropped from the day's schedule |
 
-When you mark a shot as **Completed**, Set View automatically advances to the next item in the list and the status is synced back to your main shotlist so completion widgets and reports stay up to date.
+## Managing your shoot day schedule
 
-<Steps>
-  <Step title="Start a shot">
-    Tap **In progress** on the current shot card when your crew begins setting up or rolling camera.
-  </Step>
-  <Step title="Complete a shot">
-    Tap **Completed** when the director calls it. Set View advances to the next item automatically.
-  </Step>
-  <Step title="Step back if needed">
-    Use the **Previous** navigation button to return to a shot and update its status if something changes.
-  </Step>
-</Steps>
+The schedule panel alongside the shot list shows all the blocks for the day — scenes, crew calls, meal breaks, company moves, and other events. You can:
 
-## Schedule blocks
+- **Reorder** blocks by dragging them
+- **Add a new block** for any unplanned event (a safety meeting, an unexpected setup, a company move)
+- **Adjust durations** inline by clicking any block's time field
 
-Not every item in a shoot day is a shot. Schedule blocks represent non-shooting time — meals, travel, equipment moves, safety briefings, and similar events. They appear inline in the shot order, just like shots, so your execution flow matches the full callsheet.
+Changes to the schedule reflect immediately in the callsheet for that day, so there's no need to update both separately.
 
-When a schedule block is the current item, the block card shows the block type with a relevant icon (meals show a fork and knife, travel shows a car, etc.) along with any notes attached to the block. You can mark a schedule block as started or completed the same way you would a shot.
+## Live Feed
 
-## Progress indicator
+Live Feed lets you broadcast the current shot status to your entire crew — and any clients or stakeholders — in real time. Anyone with the link can follow along without a CineFlow account.
 
-A progress bar at the top of the Set View screen shows how far through the shoot day you are. The bar fills as shots are marked complete. You can also see at a glance:
+See [Live Feed](/collaboration/live-feed) for setup instructions.
 
-- How many shots are completed
-- How many shots remain
-- Whether any shots are currently in progress
+## Camera reports
 
-This gives the director, AD, and any department heads a live reading of where the day stands without needing to count anything manually.
-
-## Live Feed integration
-
-Set View is connected to CineFlow's Live Feed feature. When a Live Feed is active for the current shoot day, anyone watching the feed sees the current shot status broadcast in real time — no manual updates required from your end.
+At the end of each shoot day, you can create a camera report to document exactly what was shot, on which camera, with which magazine, and how many takes each shot took.
 
 <Steps>
-  <Step title="Activate the Live Feed">
-    Open the Live Feed controls in Set View (look for the broadcast icon near the top of the screen). Start the feed for the current shoot day.
+  <Step title="Navigate to Camera Reports">
+    In the project sidebar, select **Camera Reports**. The list shows all reports grouped by shoot day.
   </Step>
-  <Step title="Share the link">
-    Copy the Live Feed link and share it with producers, clients, or remote crew. They can follow along on any device without a CineFlow account.
-  </Step>
-  <Step title="Status updates broadcast automatically">
-    As you mark shots in progress or completed in Set View, the Live Feed updates for all viewers immediately.
-  </Step>
-</Steps>
-
-See [Live Feed](/collaboration/live-feed) for full setup instructions, including how to pause and stop a broadcast.
-
-## Camera Reports
-
-Camera reports can be created and filled in directly from the shoot day context. A camera report logs each shot, the camera and magazine used, the rolls exposed, and any relevant take notes — essential paperwork for editorial and the lab.
-
-<Steps>
-  <Step title="Open camera reports">
-    Navigate to **Camera Reports** in the project sidebar. Camera reports are listed by shoot day.
-  </Step>
-  <Step title="Create a new report">
-    Select a shoot day from the dropdown and click **New Report**. CineFlow creates a blank report for that day and opens the editor.
+  <Step title="Create a report for today">
+    Select the shoot day and click **New Report**. CineFlow creates a blank report for that day and opens the editor.
   </Step>
   <Step title="Add shots to the report">
-    Inside the report editor, use the **scene/shot picker** to select shots from your shotlist. Shots are added as entries in the report.
+    Use the scene/shot picker to select shots from your shot list. Shots are added as entries in the report.
   </Step>
   <Step title="Log takes">
-    For each shot entry, add individual takes. Record the camera body, magazine, roll number, lens, and any slate or take notes. Takes carry metadata forward automatically where possible so you don't re-enter the same camera details on every line.
+    For each shot entry, add individual takes. Record the camera body, magazine, roll number, lens, and any slate or take notes. CineFlow carries camera and lens data forward from the previous take automatically so you don't have to re-enter the same details every time.
   </Step>
   <Step title="Lock the report">
-    When the day is wrapped and the report is complete, lock it. Locked reports are read-only and display a lock badge on the report list.
+    When the day is wrapped and the report is complete, lock it. Locked reports are read-only and display a lock badge in the report list.
   </Step>
 </Steps>
 
 <Warning>
-Deleting a camera report permanently removes all shot entries and takes logged against it. This action cannot be undone. Use the lock status instead to close out a completed report without losing data.
+  Deleting a camera report permanently removes all shot entries and takes logged against it. Lock the report instead of deleting it when you want to preserve the record.
 </Warning>
-
-See [Documents, diagrams, and camera reports](/features/diagrams-documents) for more detail on the camera report editor fields.

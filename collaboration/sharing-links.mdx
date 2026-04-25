@@ -3,43 +3,41 @@ title: "Share CineFlow documents with shareable links"
 description: "Generate read-only shareable links for shot lists, scripts, callsheets, and gear lists — no CineFlow account required for recipients to view them."
 ---
 
-CineFlow lets you share individual documents with anyone using a secure, read-only link. Recipients don't need a CineFlow account to open the link—they can view the document straight from their browser. You can create multiple links for the same document, label them for different audiences, and revoke any link at any time.
+CineFlow lets you share individual documents with anyone using a secure, read-only link. Recipients don't need a CineFlow account to open the link — they can view the document straight from their browser. You can create multiple links for the same document, label them for different audiences, and revoke any link at any time.
 
 ## What you can share
-
-The following document types support shareable links:
 
 <CardGroup cols={2}>
   <Card title="Shot list" icon="clapperboard">
     Share a read-only view of your shot list, including scene breakdowns, shot details, and custom fields.
   </Card>
-  <Card title="Script" icon="file-text">
-    Share a formatted read-only view of a script. Recipients see the Fountain-formatted content rendered cleanly in the browser.
+  <Card title="Script" icon="scroll">
+    Share a formatted read-only view of a script, rendered cleanly in standard screenplay format.
   </Card>
   <Card title="Callsheet" icon="calendar">
     Share a published callsheet with crew and cast. You can also email the link directly to recipients from the share dialog.
   </Card>
-  <Card title="Gear list" icon="package">
+  <Card title="Gear list" icon="wrench">
     Share a filtered or full view of your gear list, optionally scoped to specific departments or equipment owners.
   </Card>
 </CardGroup>
 
 ## Generating a share link
 
-The process is the same across all document types. Open the document you want to share and look for the share button in the toolbar, then follow these steps:
+The process is the same across all document types:
 
 <Steps>
   <Step title="Open the share dialog">
-    In the relevant module—shot list, script, callsheet, or gear list—click the share icon in the toolbar. The share dialog opens.
+    In the relevant module — shot list, script, callsheet, or gear list — click the share icon in the toolbar.
   </Step>
   <Step title="Create a new link">
     Click **Create new link**. CineFlow generates a unique, secure token for this link.
   </Step>
   <Step title="Label the link (optional)">
-    Type a label in the text field at the top of the link card, such as "Director cut" or "Client review". Labels help you keep track of who each link was created for.
+    Type a label such as "Director cut" or "Client review". Labels help you track who each link was created for.
   </Step>
   <Step title="Copy and share the link">
-    Click the copy icon next to the link URL. Paste the link into an email, message, or wherever you need to share it.
+    Click the copy icon next to the link URL. Paste it into an email, message, or wherever you need to share it.
   </Step>
 </Steps>
 
@@ -47,21 +45,15 @@ You can create as many links as you need for a single document. Each link has it
 
 ## What recipients see
 
-When someone opens a share link, they see a read-only view of the document. The exact content depends on the document type:
+When someone opens a share link, they see a read-only view of the document. No editing controls are shown and no CineFlow account is required.
 
 - **Shot list** — scene names, shot numbers, descriptions, shot type, angle, movement, lens, and any custom fields.
 - **Script** — the full script rendered in standard screenplay format.
-- **Callsheet** — the published version of the callsheet at the time it was last published (not a live draft).
+- **Callsheet** — the most recently published version of the callsheet.
 - **Gear list** — equipment items grouped by department or owner, with status, quantity, and notes.
 
-No editing controls are shown. Recipients do not need a CineFlow account to view the document.
-
-## Share link format
-
-When CineFlow generates a share link, it copies a unique URL to your clipboard that you can paste anywhere. Recipients open the link in their browser — no account or login required.
-
 <Note>
-  Callsheet links point to the most recently published version of the callsheet. If you update the callsheet and want recipients to see the changes, you need to publish again from the callsheet's share dialog.
+  Callsheet links point to the most recently published version. If you update the callsheet and want recipients to see the changes, publish again and the existing link will reflect the new version.
 </Note>
 
 ## Gear list filters
@@ -70,31 +62,29 @@ When sharing a gear list, you can restrict what a link shows to specific departm
 
 <Steps>
   <Step title="Expand the filter panel">
-    On the link card, click the filter summary row (it shows text like "All departments · All owners") to expand the filter options.
+    On the link card, click the filter summary row to expand the filter options.
   </Step>
   <Step title="Select departments">
     Check the departments you want to include. If nothing is checked, all departments are included.
   </Step>
   <Step title="Select owners">
-    If your gear list has multiple equipment owners, you can restrict the link to show only items belonging to specific owners.
+    If your gear list has multiple equipment owners, restrict the link to show only items belonging to specific owners.
   </Step>
 </Steps>
 
 ## Revoking a share link
 
-To stop a link from working:
-
 <Tabs>
   <Tab title="Disable the link">
-    Toggle the **Active** switch on the link card to off. The link becomes inactive immediately—anyone who tries to open it will see an error. You can re-enable it later.
+    Toggle the **Active** switch on the link card to off. The link becomes inactive immediately — anyone who tries to open it will see an error. You can re-enable it later.
   </Tab>
   <Tab title="Delete the link">
-    Click the trash icon (or **Remove link** for gear lists) on the link card. This permanently deletes the link and cannot be undone.
+    Click the trash icon on the link card. This permanently deletes the link and cannot be undone.
   </Tab>
 </Tabs>
 
 <Warning>
-  Once a link is deleted, the URL stops working immediately. Anyone who has the old link will no longer be able to open the document. Disabling (rather than deleting) is safer if you might want to re-enable access later.
+  Once a link is deleted, the URL stops working immediately. Disabling is the safer option if you might want to re-enable access later.
 </Warning>
 
 ## Emailing a callsheet directly
@@ -106,12 +96,12 @@ Callsheets have an additional option to email the share link directly to recipie
     Open the callsheet and click the share button.
   </Step>
   <Step title="Publish the callsheet">
-    If you haven't published yet, click **Publish**. You can also click **Publish & send** to publish and email in one step.
+    If you haven't published yet, click **Publish**. You can also click **Publish & send** to do both in one step.
   </Step>
   <Step title="Add recipients">
-    Type email addresses into the recipient field and press Enter after each one. You can also paste a comma-separated list. If your callsheet already has crew and cast added, click **Add callsheet crew & cast** to pull in their emails automatically.
+    Type email addresses into the recipient field and press Enter after each one, or paste a comma-separated list. Click **Add callsheet crew & cast** to pull in crew email addresses automatically.
   </Step>
   <Step title="Send">
-    Click **Send to N recipients**. CineFlow emails each recipient the link to the published callsheet.
+    Click **Send to N recipients**. CineFlow emails each recipient a link to the published callsheet.
   </Step>
 </Steps>

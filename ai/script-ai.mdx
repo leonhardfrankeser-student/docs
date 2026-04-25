@@ -3,11 +3,9 @@ title: "AI-assisted script writing and scene import in CineFlow"
 description: "Polish your screenplay, continue writing, generate shot suggestions from your script, and create storyboard images from the Script workspace."
 ---
 
-The Script workspace in CineFlow includes a set of AI tools that work directly on your screenplay content. You can ask the AI to improve an existing draft, continue writing from where you left off, extract scenes and shots from a script, or generate storyboard images for individual shots. All of these actions are available from the toolbar inside the Script workspace.
+The Script workspace includes a set of AI tools that work directly on your screenplay content. You can ask the AI to improve an existing draft, continue writing from where you left off, extract scenes and shots from a script, or generate storyboard images for individual shots — all from the toolbar inside the Script workspace.
 
 ## AI actions in the Script workspace
-
-CineFlow's script AI supports four distinct actions:
 
 | Action | What it does |
 |--------|-------------|
@@ -23,25 +21,25 @@ CineFlow's script AI supports four distinct actions:
     Open a project and navigate to the **Script** tab.
   </Step>
   <Step title="Trigger Polish from the toolbar">
-    Select **Polish** from the AI actions menu in the Script toolbar. CineFlow sends your current script content to the AI.
+    Select **Polish** from the AI actions menu. CineFlow sends your current script content to the AI.
   </Step>
   <Step title="Review the result">
-    The polished version streams back into the editor. Check the changes and edit anything you want to keep or discard.
+    The polished version streams back into the editor. Check the changes and edit anything you want to adjust further.
   </Step>
 </Steps>
 
 <Note>
-  Polish preserves your scene headings, character names, and story structure. It focuses on line-level improvements — tightening action blocks, improving rhythm in dialogue, and removing redundant description.
+  Polish preserves your scene headings, character names, and story structure. It focuses on line-level improvements — tightening action blocks, improving dialogue rhythm, and removing redundant description.
 </Note>
 
 ## Continuing your script
 
 <Steps>
   <Step title="Choose Continue from the AI toolbar">
-    Select **Continue** and specify how many pages you'd like the AI to write. One screenplay page is approximately 250 words.
+    Select **Continue** and specify how many pages you'd like the AI to write. One screenplay page is roughly 250 words.
   </Step>
   <Step title="Let the AI write">
-    The new content streams in after your existing script. The AI matches your tone, style, and established characters, and deliberately leaves the narrative open for further continuation.
+    New content streams in after your existing script. The AI matches your tone, style, and established characters, and leaves the narrative open for further continuation.
   </Step>
   <Step title="Edit and integrate">
     Review the generated pages and integrate them into your draft. The AI output follows Fountain formatting conventions, so scene headings, character names, and dialogue will parse correctly.
@@ -49,7 +47,7 @@ CineFlow's script AI supports four distinct actions:
 </Steps>
 
 <Tip>
-  For best results when using **Continue**, write at least two or three scenes before invoking it. The AI uses your existing tone and characters as its guide — the more material it has, the better it matches your voice.
+  For best results when using **Continue**, write at least two or three scenes first. The more material the AI has to go on, the better it matches your voice.
 </Tip>
 
 ## Smart scene import (AI reads your script)
@@ -58,7 +56,7 @@ Smart scene import lets CineFlow read your script content and create scene and s
 
 <Steps>
   <Step title="Use Generate scenes from the toolbar">
-    Select **Generate scenes** from the AI toolbar. CineFlow analyzes your script and returns a list of suggested scenes with setting (INT/EXT) and time of day.
+    Select **Generate scenes** from the AI toolbar. CineFlow analyses your script and returns a list of suggested scenes with setting (INT/EXT) and time of day.
   </Step>
   <Step title="Review the suggested scenes">
     The AI returns a structured list. Review it and confirm which scenes to add to your shot list.
@@ -84,7 +82,7 @@ For any shot in your shot list, you can generate a storyboard image from the sho
 
 <Steps>
   <Step title="Open a shot in the shot list">
-    Go to your project's shot list and open the shot you want to storyboard.
+    Go to your shot list and open the shot you want to storyboard.
   </Step>
   <Step title="Trigger storyboard generation">
     Click the storyboard generation button on the shot. CineFlow uses your shot description as the prompt.
@@ -102,13 +100,13 @@ For any shot in your shot list, you can generate a storyboard image from the sho
 
 <AccordionGroup>
   <Accordion title="Format your script with proper Fountain conventions">
-    The AI generates and reads scripts in Fountain format. Scene headings must start with `INT.` or `EXT.`, character names must be in ALL CAPS on their own line with a blank line before them, and dialogue follows immediately after. Proper formatting ensures the parser handles generated content correctly and that scene and shot generation reads your structure accurately.
+    The AI generates and reads scripts in Fountain format. Scene headings must start with `INT.` or `EXT.`, character names must be in ALL CAPS on their own line, and dialogue follows immediately after. Proper formatting ensures the parser handles generated content correctly.
   </Accordion>
   <Accordion title="Give Generate shots enough context">
-    If you're generating shots for a scene that's more action than dialogue, paste or type a brief description of what happens — even a sentence — into the scene content field. The AI uses this alongside the scene heading and setting to produce more relevant shot suggestions.
+    If you're generating shots for a heavy action scene, paste or type a brief description of what happens — even a sentence — into the scene content field. The AI uses this alongside the scene heading and setting to produce more relevant shot suggestions.
   </Accordion>
   <Accordion title="Use Polish before exporting">
-    Run **Polish** as a final pass before you export your script to PDF. It catches inconsistent formatting, cleans up action line rhythm, and tightens dialogue without changing your story.
+    Run **Polish** as a final pass before exporting to PDF. It catches inconsistent formatting, cleans up action line rhythm, and tightens dialogue without changing your story.
   </Accordion>
   <Accordion title="Continue in short increments">
     Requesting one or two pages at a time gives you more control over where the story goes than requesting five or more pages in a single pass. You can always run **Continue** again.
@@ -117,4 +115,4 @@ For any shot in your shot list, you can generate a storyboard image from the sho
 
 ## Powered by AI
 
-The Script AI runs on Anthropic Claude and is built into your CineFlow subscription. Storyboard generation uses an AI image model. You don't need to configure API keys or enable anything — these features are available in the Script workspace by default.
+The Script AI runs on Anthropic Claude and is built into your CineFlow subscription. Storyboard generation uses a separate AI image model. You don't need to configure API keys or enable anything — these features are available in the Script workspace by default.

@@ -7,17 +7,17 @@ The shot list is where your production takes visual shape. CineFlow gives you a 
 
 ## Creating scenes and shots
 
-Your shot list is organised into **scenes**, each containing one or more **shots**. You can add as many scenes and shots as your project requires.
+Your shot list is organised into **scenes**, each containing one or more **shots**.
 
 <Steps>
   <Step title="Open the Shot List">
     Navigate to your project and select **Shot List** from the sidebar. CineFlow automatically creates a version if none exists yet.
   </Step>
   <Step title="Add a scene">
-    Click **New Scene** in the toolbar, or press `Alt`+`Shift`+`A`. Give the scene a name that matches your script (for example, *EXT. ROOFTOP – DAY*).
+    Click **New Scene** in the toolbar, or press `Alt+Shift+A`. Give the scene a name that matches your script (for example, *EXT. ROOFTOP – DAY*).
   </Step>
   <Step title="Add a shot">
-    With a scene selected, click **New Shot** or press `Alt`+`Shift`+`T`. A new shot row appears inside the scene.
+    With a scene selected, click **New Shot** or press `Alt+Shift+T`. A new shot row appears inside the scene.
   </Step>
   <Step title="Fill in shot details">
     Click any field in the shot row to edit it inline. See the full list of fields below.
@@ -32,15 +32,22 @@ Each shot supports the following fields:
 |---|---|
 | **Shot number** | A short identifier such as `1A` or `42`. |
 | **Description** | A brief note on what the shot captures. |
+| **Shot type** | Wide, Medium, Close-Up, ECU, OTS, POV, Insert, Two-Shot, Establishing, and others. |
+| **Status** | Track whether a shot is planned, approved, or completed. |
 | **Lens** | Focal length or lens name (for example, `35mm` or `85mm`). |
-| **Camera angle** | Eye-level, low angle, high angle, bird's eye, etc. |
-| **Camera movement** | Static, pan, tilt, dolly, handheld, crane, etc. |
+| **Camera angle** | Eye-level, low angle, high angle, bird's eye, Dutch, and others. |
+| **Camera movement** | Static, pan, tilt, dolly, handheld, crane, Steadicam, and others. |
+| **Cast members** | Tag the cast appearing in the shot — pulls from your project's People page. |
 | **Duration** | Estimated screen time for the shot. |
 | **Notes** | Any additional on-set instructions or reminders. |
 
+<Tip>
+  You can add custom columns to your shot list for any data your production needs. Use the **Columns** menu in the toolbar to toggle built-in fields on and off, or to create a custom field.
+</Tip>
+
 ## Reordering shots with drag-and-drop
 
-You can reorganise shots within a scene, or move shots between scenes, by dragging the grab handle on the left side of any shot row. Release the shot in its new position and CineFlow saves the order automatically.
+Reorganise shots within a scene, or move shots between scenes, by dragging the grab handle on the left side of any shot row. Release the shot in its new position and CineFlow saves the order automatically.
 
 <Tip>
   Reordering scenes works the same way — drag the scene header to change the sequence of scenes across your shot list.
@@ -52,10 +59,10 @@ When you have a script in CineFlow, you can link each shot list scene to the cor
 
 <Steps>
   <Step title="Open the script dock">
-    Press `Alt`+`\` to toggle the script dock on the right side of the shot list editor. The dock displays your script so you can reference it while building shots.
+    Press `Alt+\` to toggle the script dock on the right side of the shot list editor. The dock displays your script so you can reference it while building shots.
   </Step>
   <Step title="Link a scene">
-    On any shot list scene header, click the **Link to script scene** button (the chain icon). Select the matching scene from the dropdown. The link is shown with the scene number pulled from your script.
+    On any shot list scene header, click the **Link to script scene** button (the chain icon). Select the matching scene from the dropdown. The link shows the scene number pulled from your script.
   </Step>
 </Steps>
 
@@ -65,21 +72,19 @@ When you have a script in CineFlow, you can link each shot list scene to the cor
 
 ## Scheduling shots to shoot days
 
-Each shot can be assigned to a specific shoot day, letting you plan your production schedule directly inside the shot list.
-
-Open the shoot day panel from the toolbar and drag shots to the appropriate day, or use the inline shoot day selector on each shot row. CineFlow keeps shoot day assignments in sync with your callsheets.
+Each shot can be assigned to a specific shoot day, letting you plan your production schedule directly inside the shot list. Open the shoot day panel from the toolbar and drag shots to the appropriate day, or use the inline shoot day selector on each shot row. CineFlow keeps shoot day assignments in sync with your callsheets.
 
 ## AI storyboard generation
 
-CineFlow can generate a storyboard image for any shot using AI. Select a shot, open its detail panel, and click **Generate storyboard**. The AI reads the shot's description, lens, and angle fields to produce a visual reference image.
+CineFlow can generate a storyboard image for any shot using AI. Select a shot, open its detail panel, and click **Generate storyboard**. The AI reads the shot's description, lens, and angle fields to produce a cinematic sketch in 16:9 — clean black-and-white, film production style.
 
 <Note>
-  Storyboard generation is powered by a remote AI service and requires an internet connection. Generated images are stored in your project's cloud storage.
+  Storyboard generation requires an internet connection. Generated images are stored in your project's cloud storage and count toward your plan's storage quota.
 </Note>
 
 ## Versioning your shot list
 
-CineFlow automatically maintains versions of your shot list so you can track changes over time.
+CineFlow maintains a version history so you can track changes over time and roll back if needed.
 
 <AccordionGroup>
   <Accordion title="Viewing versions">
@@ -89,13 +94,13 @@ CineFlow automatically maintains versions of your shot list so you can track cha
     Click **Save version** in the toolbar to snapshot your current shot list. You can add a label to describe what changed.
   </Accordion>
   <Accordion title="Restoring a version">
-    In the Versions panel, select the version you want and click **Restore**. Your current shot list is replaced with the selected snapshot.
+    In the Versions panel, select the version you want and click **Restore**. Your current shot list is replaced with that snapshot.
   </Accordion>
 </AccordionGroup>
 
 ## Exporting the shot list as PDF
 
-To produce a print-ready shot list for your crew, click **Export PDF** in the toolbar or press `Alt`+`Shift`+`S`. Choose your layout options in the export dialog, then click **Download**.
+To produce a print-ready shot list for your crew, click **Export PDF** in the toolbar or press `Alt+Shift+S`. Choose your layout options in the export dialog, then click **Download**.
 
 <Note>
   PDF exports count against your plan's monthly export limit. Free plans include 10 exports per month; Solo plans include 100. Team and Pro plans have unlimited PDF exports.
@@ -103,7 +108,7 @@ To produce a print-ready shot list for your crew, click **Export PDF** in the to
 
 ## Sharing the shot list
 
-You can share a read-only view of your shot list with collaborators who do not have a CineFlow account.
+Generate a read-only view of your shot list that anyone can open — no CineFlow account required.
 
 <Steps>
   <Step title="Open the share dialog">
@@ -112,11 +117,14 @@ You can share a read-only view of your shot list with collaborators who do not h
   <Step title="Generate a link">
     Click **Create link**. CineFlow generates a unique, shareable URL.
   </Step>
+  <Step title="Configure what the link shows">
+    Optionally filter the shared view by specific scenes, shoot days, or custom fields. Each link can be labelled (for example, "Director cut" or "Client review") so you know who it was created for.
+  </Step>
   <Step title="Copy and send">
-    Copy the link and share it with your team. Anyone with the link can view the shot list without logging in.
+    Copy the link and share it. Anyone with the link can view the shot list without logging in.
   </Step>
   <Step title="Revoke access">
-    Return to the share dialog and click **Revoke** to deactivate the link at any time.
+    Return to the share dialog and toggle the link off, or delete it entirely, to deactivate it at any time.
   </Step>
 </Steps>
 
@@ -124,11 +132,7 @@ You can share a read-only view of your shot list with collaborators who do not h
 
 | Action | Shortcut |
 |---|---|
-| New scene | `Alt`+`Shift`+`A` |
-| New shot | `Alt`+`Shift`+`T` |
-| Export PDF | `Alt`+`Shift`+`S` |
-| Toggle script dock | `Alt`+`\` |
-
-<Tip>
-  Press `Alt`+`,` at any time to open Settings, or `Alt`+`N` to start a new project.
-</Tip>
+| New scene | `Alt+Shift+A` |
+| New shot | `Alt+Shift+T` |
+| Export PDF | `Alt+Shift+S` |
+| Toggle script dock | `Alt+\` |

@@ -1,6 +1,6 @@
 ---
 title: "CineFlow desktop and mobile apps"
-description: "Download the macOS desktop app or iOS app, stay up to date automatically, work offline, and use Live Activities on the Dynamic Island during a shoot."
+description: "Download the macOS desktop app or iOS app, stay up to date automatically, and use Live Activities on the Dynamic Island during a shoot."
 ---
 
 CineFlow is available as a native macOS desktop app and an iOS app, alongside the web app at [app.cineflow.cloud](https://app.cineflow.cloud). All three share the same account and sync your data in real time, so you can move between a laptop in the production office, a phone on set, and a browser at the editing suite without any friction.
@@ -9,7 +9,7 @@ CineFlow is available as a native macOS desktop app and an iOS app, alongside th
 
 ### Downloading
 
-The desktop app is available from the CineFlow website. You can also visit [app.cineflow.cloud](https://app.cineflow.cloud) directly — the download link for macOS is available from there.
+The desktop app is available from the CineFlow website.
 
 <Steps>
   <Step title="Download the installer">
@@ -25,27 +25,19 @@ The desktop app is available from the CineFlow website. You can also visit [app.
 
 ### Auto-updates
 
-The desktop app checks for updates automatically. When a new version is available, you'll see an update prompt inside the app. Accepting it downloads and installs the update without you needing to visit the website again.
+The desktop app checks for updates automatically. When a new version is available, you'll see an update prompt inside the app. Accepting it downloads and installs the update without visiting the website again.
 
 <Note>
-  If you dismiss an update prompt, CineFlow will remind you again the next time it checks. Keeping the app up to date ensures you have the latest features and fixes.
+  If you dismiss an update prompt, CineFlow will remind you next time it checks. Keeping the app up to date ensures you have the latest features and fixes.
 </Note>
-
-### Offline support
-
-The desktop app lets you access your projects when you don't have an internet connection. You can browse shot lists, callsheets, and other project content offline. Changes you make while offline sync back to the server the next time a connection is available.
-
-<Tip>
-  Open a project before heading to a location with poor connectivity. CineFlow caches the project data locally so everything is ready when you arrive on set.
-</Tip>
 
 ### Desktop vs. web
 
-The desktop app and the web app offer the same features. The desktop app adds:
+The desktop app and the web app offer the same features. The desktop app additionally provides:
 
-- **Offline access** to your projects
 - **Native system notifications** for project updates when the app is running in the background
-- **Persistent login** — you stay signed in between sessions without needing to re-authenticate
+- **Persistent login** — you stay signed in between sessions without re-authenticating
+- **Deep link support** — `cineflow://` links open directly in the app
 
 ## iOS app
 
@@ -67,7 +59,7 @@ Search for **CineFlow** in the App Store, or use the link on the CineFlow websit
 
 ### Push notifications on iOS
 
-To receive push notifications, you need to grant permission in iOS Settings.
+To receive push notifications, grant permission in iOS Settings.
 
 <Steps>
   <Step title="Open iOS Settings">
@@ -77,15 +69,15 @@ To receive push notifications, you need to grant permission in iOS Settings.
     Scroll down and tap **CineFlow**.
   </Step>
   <Step title="Enable notifications">
-    Tap **Notifications** and turn on **Allow Notifications**. Choose your preferred alert styles — Lock Screen, Notification Centre, and Banners are all supported.
+    Tap **Notifications** and turn on **Allow Notifications**. Lock Screen, Notification Centre, and Banners are all supported.
   </Step>
 </Steps>
 
-Once permission is granted, configure which events send push notifications in **Settings > Notifications** inside CineFlow. See [notification preferences](/settings/notifications) for details.
+Once permission is granted, configure which events send push notifications in **Settings → Notifications** inside CineFlow. See [Notification preferences](/settings/notifications) for details.
 
 ### Live Activities
 
-During a Live Feed session on set, CineFlow can show the current shot on your iPhone's Dynamic Island and lock screen using iOS Live Activities.
+During a Live Feed session on set, CineFlow shows the current shot on your iPhone's Dynamic Island and lock screen using iOS Live Activities.
 
 When a Live Feed is active, a Live Activity starts automatically on any iPhone running the CineFlow app. It displays:
 
@@ -93,7 +85,7 @@ When a Live Feed is active, a Live Activity starts automatically on any iPhone r
 - Progress through the day's shots
 - Scene information and lens/camera details
 - An "up next" indicator for the following shot
-- A shot timer (count up or count down, depending on how the Live Feed is configured)
+- A live shot timer
 
 The Live Activity updates in real time as the shot caller advances through the list. You can glance at your lock screen or Dynamic Island without unlocking your phone or opening the app.
 
@@ -103,13 +95,7 @@ The Live Activity updates in real time as the shot caller advances through the l
 
 ## Switching between platforms
 
-Your account and all project data sync across the web, desktop, and iOS apps in real time. You can:
-
-- Start a callsheet on your laptop and finish it on your iPhone
-- Check shot progress on your phone while the production coordinator monitors the full shot list on the desktop
-- Open the web app on any computer without installing anything
-
-There is no manual sync step. As long as you are signed into the same account, every change appears on all your devices within seconds.
+Your account and all project data sync across the web, desktop, and iOS apps in real time. There is no manual sync step — as long as you're signed into the same account, every change appears on all your devices within seconds.
 
 <AccordionGroup>
   <Accordion title="Do I need a separate account for each platform?">
@@ -117,8 +103,5 @@ There is no manual sync step. As long as you are signed into the same account, e
   </Accordion>
   <Accordion title="Is there a Windows desktop app?">
     The desktop app is currently available for macOS. A Windows build is in progress — check the CineFlow website or release notes for availability updates.
-  </Accordion>
-  <Accordion title="Will my offline changes conflict with edits made on other devices?">
-    CineFlow applies offline changes when you reconnect. If the same field was edited on another device while you were offline, the most recent change wins. For collaborative shot lists and callsheets, it's best to coordinate with your team before making bulk edits offline.
   </Accordion>
 </AccordionGroup>

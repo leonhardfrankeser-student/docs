@@ -1,9 +1,9 @@
 ---
-title: "Write and manage your film script in CineFlow's editor"
+title: "Write and manage your film script in CineFlow"
 description: "Draft, import, and organise your screenplay in CineFlow's dedicated script workspace — with scene navigation, AI assistance, versioning, and export."
 ---
 
-The Script workspace in CineFlow is a first-class writing environment built for film production. You can draft a script from scratch, import an existing one, navigate scenes in the left panel, link scenes to your shot list, and export or share the finished document — all without leaving your project.
+The Script workspace is a first-class writing environment built for film production. You can draft a script from scratch, import an existing one, navigate scenes in the left panel, link scenes to your shot list, and export or share the finished document — all without leaving your project.
 
 ## Opening the script workspace
 
@@ -11,36 +11,39 @@ From your project sidebar, select **Script**. The workspace loads with a full-wi
 
 ## Writing a script
 
-Click anywhere in the editor and start typing. The editor supports standard screenplay formatting. As you add content, CineFlow automatically detects scene headings and populates the left-hand scene navigator so you can jump between scenes instantly.
+Click anywhere in the editor and start typing. The editor uses Fountain-style screenplay formatting. As you add content, CineFlow automatically detects scene headings and populates the left-hand scene navigator so you can jump between scenes instantly.
 
 <Tip>
-  Scene headings are detected when they begin with common sluglines such as `INT.` or `EXT.`. Keep your headings in this format for the navigator to work correctly.
+  Scene headings are detected when they start with `INT.` or `EXT.`. Keep your headings in this format for the navigator and the shot list linker to work correctly.
 </Tip>
 
 ## Navigating scenes
 
-The left panel lists every scene heading in order. Click any scene in the panel to scroll the editor to that scene immediately. This is especially useful on long scripts where scrolling would be slow.
+The left panel lists every scene heading in order. Click any scene to scroll the editor straight to it — useful on long scripts where scrolling would be slow.
 
-You can collapse the scene navigator to give yourself a wider writing surface by clicking the panel toggle in the toolbar.
+Collapse the scene navigator to get a wider writing surface by clicking the panel toggle in the toolbar.
 
-## AI-assisted script generation
+## AI-assisted writing
 
-CineFlow's AI can help you develop your script in several ways:
+CineFlow's AI can help develop your script in several ways. See [AI-assisted script writing](/ai/script-ai) for the full guide. The quick summary:
 
 <AccordionGroup>
-  <Accordion title="Generate from a brief">
-    Paste or type a short production brief into the AI prompt field and click **Generate**. CineFlow produces a draft script based on your brief, which you can then edit freely.
+  <Accordion title="Polish">
+    Improves dialogue, action lines, pacing, and clarity while preserving your original intent and structure.
   </Accordion>
-  <Accordion title="Expand or rewrite a scene">
-    Select one or more scenes in the navigator, open the AI panel, and choose **Rewrite** or **Expand**. The AI works only on the selected scenes, leaving the rest of your script untouched.
+  <Accordion title="Continue">
+    Writes new screenplay pages that continue from the end of your current script, matching your established tone and characters.
   </Accordion>
-  <Accordion title="Smart import from notes">
-    Paste unstructured notes or a treatment into the AI importer. CineFlow parses the text and converts it into properly formatted script scenes.
+  <Accordion title="Generate shots from a scene">
+    Reads a scene and suggests individual shot setups — shot type, angle, lens, movement — ready to add to your shot list.
+  </Accordion>
+  <Accordion title="Smart scene import">
+    Paste unstructured notes or a treatment into the AI importer. CineFlow parses the text and converts it into properly formatted scenes.
   </Accordion>
 </AccordionGroup>
 
 <Note>
-  AI generation requires an internet connection and uses CineFlow's cloud AI service. Generation time depends on the length of your brief and server load.
+  AI features require an internet connection and use CineFlow's cloud AI service (Anthropic Claude). No API key or configuration is needed.
 </Note>
 
 ## Importing a script
@@ -82,54 +85,36 @@ If you already have a script in another format, you can bring it into CineFlow w
 
 ## Linking script scenes to shots
 
-Once your shot list contains scenes, you can create a two-way link between a script scene and a shot list scene.
+Once your shot list contains scenes, you can create a two-way link between a script scene and its corresponding shot list scene. Open the script dock in the shot list (`Alt+\`) and use the chain icon on each scene header to link them. Changes to the script scene heading update the reference in the shot list automatically.
 
-In the scene navigator, click the link icon next to any scene. A dropdown shows the matching scenes from your shot list. Select the one you want to link. Linked scenes display a small indicator so you can see at a glance which script scenes have corresponding shots.
+## Commenting and collaboration
 
-This link is visible from the shot list side as well — toggling the script dock (`Alt`+`\` on the Shot List page) lets you view the linked script scene while building shots.
+You can leave threaded comments on any line of your script. Click the comment icon in the margin next to any scene block to open the comment thread. Team members with access to the project can reply directly — replies trigger a notification back to the original commenter.
 
 ## Snapshots and version history
 
-CineFlow automatically tracks your script history through snapshots. You can also create manual snapshots at any milestone in your writing process.
+The script editor maintains a full snapshot history. Click **Snapshots** in the toolbar to browse past versions of the document. Each snapshot captures the full script text at that point in time, with a timestamp and optional label.
 
-<Steps>
-  <Step title="Create a snapshot">
-    Click **Snapshots** in the toolbar, then click **Save snapshot**. Optionally add a label such as *First draft* or *After table read*.
-  </Step>
-  <Step title="Browse snapshots">
-    The Snapshots panel lists all saved versions in reverse chronological order. Click any snapshot to preview its content.
-  </Step>
-  <Step title="Restore a snapshot">
-    With a snapshot selected, click **Restore**. The editor loads the snapshot content. Your most recent unsaved work is automatically saved as a new snapshot before the restore, so nothing is lost.
-  </Step>
-</Steps>
-
-## Exporting the script
-
-To produce a shareable document, click **Export** in the toolbar. Choose your preferred format:
-
-- **PDF** — a formatted, print-ready screenplay document
-- **Plain text** — unformatted text for use in other tools
-
-<Note>
-  PDF exports count against your plan's monthly export allowance. See your plan details in **Settings → Billing** for current limits.
-</Note>
+<Tip>
+  Take a snapshot before running **Polish** or **Continue** so you can easily restore your original draft if you want to go a different direction.
+</Tip>
 
 ## Sharing the script
 
-You can share a read-only version of your script with anyone, even if they do not have a CineFlow account.
+Generate a read-only link to share the formatted script with directors, executives, or collaborators who don't have a CineFlow account.
 
 <Steps>
   <Step title="Open the share dialog">
     Click **Share** in the toolbar.
   </Step>
   <Step title="Create a link">
-    Click **Create link** to generate a unique shareable URL.
+    Click **Create new link**. Optionally add a label. Copy and share the URL — recipients see the script rendered in clean screenplay format.
   </Step>
-  <Step title="Distribute the link">
-    Copy the URL and send it to your collaborators. They can read the script in their browser without logging in.
-  </Step>
-  <Step title="Revoke when done">
-    Open the share dialog and click **Revoke** to deactivate the link.
+  <Step title="Revoke access">
+    Toggle the link off or delete it from the share dialog at any time.
   </Step>
 </Steps>
+
+## Exporting the script
+
+Export the script as a formatted PDF from the **Export** menu in the toolbar. PDF exports count against your plan's monthly export limit.

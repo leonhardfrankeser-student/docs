@@ -3,11 +3,9 @@ title: "Reconcile your gear list with AI assistance in CineFlow"
 description: "Let AI scan your equipment list for duplicates, normalize gear names for consistency, and suggest canonical spec values based on user data."
 ---
 
-Gear lists accumulate inconsistencies over time — especially when equipment is imported from a brief, added manually across different sessions, or contributed by multiple team members. Gear Reconcile uses AI to analyze your project's equipment list and surface three types of issues: duplicate items with different names, equipment names that don't match the standard catalog, and catalog items with conflicting spec values submitted by different users. You review every suggestion before anything changes.
+Gear lists accumulate inconsistencies over time — especially when equipment is imported from a brief, added manually across different sessions, or contributed by multiple team members. Gear Reconcile uses AI to analyse your project's equipment list and surface three types of issues: duplicate items with different names, equipment names that don't match the standard catalog, and catalog items with conflicting spec values. You review every suggestion before anything changes.
 
 ## What Gear Reconcile does
-
-There are three distinct AI actions available on the Gear page:
 
 | Action | What it does |
 |--------|-------------|
@@ -35,32 +33,32 @@ When gear is imported from a brief or added at different times, the same piece o
 </Steps>
 
 <Note>
-  Items imported via Brief Import that were already matched and normalized are excluded from duplicate analysis — only unmatched items are checked.
+  Items imported via Brief Import that were already matched and normalised are excluded from duplicate analysis — only unmatched items are checked.
 </Note>
 
-## How AI normalizes gear names
+## How AI normalises gear names
 
-When you run **Find duplicates**, the AI applies knowledge of common film production equipment naming conventions. It recognizes that abbreviations, brand names, and informal shorthand often refer to the same item:
+The AI applies knowledge of common film production equipment naming conventions. It recognises that abbreviations, brand names, and informal shorthand often refer to the same item:
 
 - `C-Stand` / `C Stand` / `Century Stand` → **C-Stand**
 - `ARRI LF` / `Alexa LF` / `Alexa Large Format` → **ARRI Alexa LF**
 - `Sennheiser MKH 416` / `MKH416` / `416 Shotgun Mic` → **Sennheiser MKH 416**
 
-The suggested canonical name is always presented as a suggestion. You make the final call on what name to use.
+The suggested canonical name is always presented as a suggestion. You make the final call.
 
 ## Suggesting the correct value for a contested spec
 
-When your gear list has conflicting information for the same item — for example, different team members recorded different sensor sizes or weight figures for the same camera — you can ask the AI to recommend which value is most likely correct.
+When your gear list has conflicting information for the same item — different team members recorded different sensor sizes or weight figures for the same camera — you can ask the AI to recommend which value is most likely correct.
 
 <Steps>
   <Step title="Open the gear item with conflicting data">
-    From the Gear page, open the item that has inconsistent spec data across entries.
+    From the Gear page, open the item that has inconsistent spec data.
   </Step>
   <Step title="Select a field to resolve">
-    Choose the specific field you want the AI to analyze (for example, "sensor size" or "weight").
+    Choose the specific field you want the AI to analyse (for example, "sensor size" or "weight").
   </Step>
   <Step title="Run Suggest canonical value">
-    Click **Suggest value** for that field. The AI reviews all recorded values and returns a recommendation with a confidence level (low, medium, or high) and a brief explanation.
+    Click **Suggest value** for that field. The AI reviews all recorded values and returns a recommendation with a confidence level and a brief explanation.
   </Step>
   <Step title="Accept or dismiss the suggestion">
     Review the AI's reasoning. If you agree, apply the suggested value. If not, dismiss it and set the value manually. The suggestion is never applied automatically.
@@ -68,12 +66,12 @@ When your gear list has conflicting information for the same item — for exampl
 </Steps>
 
 <Warning>
-  AI suggestions are based only on what your team has entered — the AI never invents values from external sources. Treat every suggestion as a starting point for your own judgment, not as a verified fact.
+  AI suggestions are based only on what your team has entered — the AI never invents values from external sources. Treat every suggestion as a starting point for your own judgement, not as a verified fact.
 </Warning>
 
-## Summarizing conflicting gear data
+## Summarising conflicting gear data
 
-For items with many conflicting entries, the **Summarize contributions** action generates a plain-text overview of where your team agrees and where they differ — without you needing to compare every individual entry manually.
+For items with many conflicting entries, the **Summarize contributions** action generates a plain-text overview of where your team agrees and where they differ — without needing to compare every individual entry manually.
 
 <Steps>
   <Step title="Open the gear item">
@@ -87,20 +85,16 @@ For items with many conflicting entries, the **Summarize contributions** action 
   </Step>
 </Steps>
 
-<Note>
-  The summary is labelled as AI-generated wherever it appears in the interface. It reflects only what your team has entered — the AI does not add external information.
-</Note>
-
 ## Reviewing and accepting AI suggestions
 
 Gear Reconcile is designed around a review step. The AI returns suggestions, and you decide what to apply:
 
 - **Duplicate clusters**: you choose whether to merge, which name to use, and which items to keep
-- **Spec value suggestions**: each suggestion includes a confidence level and a one-sentence explanation of why that value was chosen
+- **Spec value suggestions**: each suggestion includes a confidence level and a one-sentence explanation
 - **Contribution summaries**: read-only — no actions to confirm, just information to guide your review
 
 <Tip>
-  Run **Find duplicates** after any brief import. Brief Import normalizes equipment names where it can, but items it couldn't confidently match are left as-is — those are the most likely candidates for duplicate entries.
+  Run **Find duplicates** after any brief import. Brief Import normalises equipment names where it can, but items it couldn't confidently match are left as-is — those are the most likely candidates for duplicate entries.
 </Tip>
 
 ## Powered by AI
