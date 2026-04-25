@@ -1,0 +1,111 @@
+{
+  "projectType": "saas",
+  "projectName": "CineFlow",
+  "projectDescription": "CineFlow is an all-in-one film production management platform that helps filmmakers plan, organize, and execute projects — from script and shot list to callsheets, cast & crew, gear, and on-set monitoring.",
+  "theme": "willow",
+  "primaryColor": "#e55b6b",
+  "lightColor": "#6767e3",
+  "darkColor": "#0c0c0c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "getting-started/account-setup",
+              "getting-started/create-project"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/shot-list",
+              "features/script",
+              "features/callsheets",
+              "features/people",
+              "features/gear",
+              "features/finance",
+              "features/set-view",
+              "features/diagrams-documents"
+            ]
+          },
+          {
+            "group": "Sharing & Collaboration",
+            "pages": [
+              "collaboration/inviting-collaborators",
+              "collaboration/sharing-links",
+              "collaboration/live-feed"
+            ]
+          },
+          {
+            "group": "AI Tools",
+            "pages": [
+              "ai/brief-import",
+              "ai/script-ai",
+              "ai/gear-reconcile"
+            ]
+          },
+          {
+            "group": "Plans & Billing",
+            "pages": [
+              "billing/plans",
+              "billing/pdf-exports",
+              "billing/storage"
+            ]
+          },
+          {
+            "group": "Settings",
+            "pages": [
+              "settings/profile",
+              "settings/notifications",
+              "settings/branding",
+              "settings/desktop-app"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Shot list editor with scenes, storyboards, and shoot day scheduling",
+    "Script workspace with AI-assisted writing and scene import",
+    "Callsheet builder with crew/talent scheduling, maps, and weather",
+    "Cast & crew management with availability tracking",
+    "Gear/equipment list with AI reconciliation and package templates",
+    "Finance module with budget tracking and daily crew cost charts",
+    "Set View — mobile-first on-set shot execution tracker",
+    "Live Feed — real-time public broadcast of current shot status",
+    "Diagrams & documents workspace with whiteboard and file storage",
+    "Camera reports per shoot day",
+    "AI brief import to auto-populate a project from a production brief",
+    "Shareable links for shot lists, scripts, callsheets, and gear lists",
+    "Project collaboration with invite system",
+    "PDF export for callsheets, shot lists, gear lists, and people",
+    "Desktop app (macOS via Tauri) with offline support and auto-updates",
+    "iOS native app via Capacitor with push notifications and Live Activities",
+    "Free, Solo, Team, and Pro subscription tiers"
+  ],
+  "publicApiSurface": [
+    "GET /live/:token — public live feed view",
+    "GET /share/:token — shared shot list view",
+    "GET /share/script/:token — shared script view",
+    "GET /share/callsheet/:token — shared callsheet view",
+    "GET /share/gear/:token — shared gear list view",
+    "POST supabase/functions/send-callsheet-email — send callsheet to crew",
+    "POST supabase/functions/confirm-callsheet-receipt — crew receipt confirmation",
+    "POST supabase/functions/generate-pdf — export callsheet/shot list/gear as PDF",
+    "POST supabase/functions/ai-brief-import — parse production brief PDF with AI",
+    "POST supabase/functions/ai-script — AI-assisted script generation/editing",
+    "POST supabase/functions/ai-smart-import — smart scene/shot import from script",
+    "POST supabase/functions/gear-ai-reconcile — AI gear list reconciliation",
+    "POST supabase/functions/generate-storyboard — AI storyboard image generation",
+    "POST supabase/functions/create-checkout — Stripe checkout session creation",
+    "POST supabase/functions/billing-portal-link — Stripe billing portal redirect",
+    "POST supabase/functions/check-subscription — subscription status check",
+    "GET supabase/functions/validate-feed-token — validate live feed token"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "aspen",
+  "name": "CineFlow Documentation",
+  "logo": {
+    "light": "/logo/Logo_Icon_Color.png",
+    "dark": "/logo/Logo_Icon_White.png",
+    "href": "https://cineflow.cloud/"
+  },
+  "colors": {
+    "primary": "#E94740",
+    "light": "#4A90A4",
+    "dark": "#10100E"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/leonhardfrankeser-student/cineflowv5-lf"
+    },
+    "links": []
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "getting-started/account-setup",
+              "getting-started/create-project"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/shot-list",
+              "features/script",
+              "features/callsheets",
+              "features/people",
+              "features/gear",
+              "features/finance",
+              "features/set-view",
+              "features/diagrams-documents"
+            ]
+          },
+          {
+            "group": "Sharing & Collaboration",
+            "pages": [
+              "collaboration/inviting-collaborators",
+              "collaboration/sharing-links",
+              "collaboration/live-feed"
+            ]
+          },
+          {
+            "group": "AI Tools",
+            "pages": [
+              "ai/brief-import",
+              "ai/script-ai",
+              "ai/gear-reconcile"
+            ]
+          },
+          {
+            "group": "Plans & Billing",
+            "pages": [
+              "billing/plans",
+              "billing/pdf-exports",
+              "billing/storage"
+            ]
+          },
+          {
+            "group": "Settings",
+            "pages": [
+              "settings/profile",
+              "settings/notifications",
+              "settings/branding",
+              "settings/desktop-app"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "appearance": {
+    "default": "system"
+  },
+  "background": {
+    "color": {
+      "light": "#F8FAF1",
+      "dark": "#0E0E0D"
+    }
+  },
+  "fonts": {
+    "family": "Inter",
+    "weight": 400
+  },
+  "seo": {
+    "indexing": "all"
+  },
+  "favicon": "/logo/CineFlow_Web_Icon.png"
+}

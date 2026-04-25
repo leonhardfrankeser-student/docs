@@ -1,0 +1,155 @@
+---
+title: "Create and send production callsheets with CineFlow"
+description: "Build professional callsheets for every shoot day — add locations, schedule scenes, set crew call times, and send directly to your team by email."
+---
+
+Callsheets are the daily briefing document that tells every crew member where to be and when. CineFlow's callsheet editor lets you build a complete, professional callsheet for each shoot day — with tabbed sections for header info, locations, the day's schedule, crew, talent, and department notes — and send it directly to your team when you're ready.
+
+## Browsing your callsheets
+
+From your project sidebar, select **Callsheets**. The list view shows all callsheets for the project. You can switch between **Cards**, **Table**, and **Kanban** views using the toggle in the toolbar. Each callsheet card displays its title, general call time, location, shoot day label, and current status (draft, published, or completed).
+
+To open a callsheet for editing, click its card.
+
+## Creating a callsheet
+
+<Steps>
+  <Step title="Start the wizard">
+    In the Callsheets list, click the **+** button (or **Create your first callsheet** if none exist yet). The callsheet wizard opens.
+  </Step>
+  <Step title="Select a shoot day">
+    Choose the shoot day this callsheet covers. CineFlow links the callsheet to that day, which lets it pull in scheduled shots and crew automatically.
+  </Step>
+  <Step title="Set basic details">
+    Enter a title, general call time, location name, and address. These appear in the callsheet header.
+  </Step>
+  <Step title="Choose scenes">
+    Select the script scenes scheduled for this shoot day. CineFlow uses this to seed the day's schedule tab.
+  </Step>
+  <Step title="Confirm">
+    Click **Create callsheet**. CineFlow creates the callsheet and opens it in the editor.
+  </Step>
+</Steps>
+
+## Editing a callsheet
+
+The callsheet editor is divided into six tabs. You can switch between them at any time — all changes save automatically.
+
+<Tabs>
+  <Tab title="Header">
+    The Header tab contains the information that appears at the top of every distributed callsheet:
+
+    - **Title** — the callsheet name (for example, *Day 3 – Warehouse*).
+    - **General call time** — the time at which the full crew is expected on set.
+    - **Location name** — a short, human-readable name for the primary location.
+    - **Address** — the street address. CineFlow geocodes this for the map embed.
+    - **Announcements** — a free-text field for important reminders visible to all recipients.
+
+    A live **map embed** appears below the address when the address is geocoded successfully. You can toggle the map on or off using the **Show map** switch.
+
+    A **weather card** is displayed alongside the header, showing forecast conditions for the shoot day and location. You can choose to show temperatures in Celsius, Fahrenheit, or both.
+  </Tab>
+  <Tab title="Locations">
+    The Locations tab lets you add multiple locations for the day — for example, a primary shoot location and a holding area.
+
+    For each location you can record:
+
+    - **Name** and **address** (with autocomplete powered by geocoding)
+    - **Description** — access instructions, what to expect on arrival
+    - **Parking** — lot name, gate instructions, crew parking rules
+    - **Parking address** — a separate address for the crew parking area
+    - **Nearest hospital** — name, address, and phone number for safety compliance
+
+    Toggle **Show map** on any location to embed a map in the distributed callsheet.
+  </Tab>
+  <Tab title="Schedule">
+    The Schedule tab is a timeline of everything happening on the shoot day. CineFlow seeds it with the scenes you selected during creation, and you can add, remove, and reorder blocks freely.
+
+    Block types include scenes, crew call, cast call, lunch, dinner, company move, bump-in, bump-out, wrap, and custom. Each block has a label, duration, and optional notes.
+
+    For scene blocks, CineFlow can display the individual shots nested underneath, with configurable shot detail fields (shot number, description, lens, movement, angle, cast members, camera). Toggle this with the **Show shots in schedule** switch.
+
+    <Tip>
+      Enable **Share schedule as scenes only** to hide shot-level detail from the version sent to talent and external crew — keeping your internal breakdown private.
+    </Tip>
+  </Tab>
+  <Tab title="Crew">
+    The Crew tab lists every crew member assigned to the project. For each person you can:
+
+    - Set an individual **call time** that overrides the general call time
+    - **Exclude** them from this particular callsheet (useful when a crew member is not needed on a specific day)
+
+    CineFlow pulls crew data from your project's People page and keeps the two in sync.
+  </Tab>
+  <Tab title="Talent">
+    The Talent tab shows all cast members scheduled for the day. For each cast member you can set:
+
+    - **Call time** — when they need to arrive on set
+    - **Pickup time** — when their transportation picks them up
+    - **H&MU time** — hair and makeup start time
+    - **Status** — one of S (Shoot), W (Wet), H (Hold), F (Forced), or SW (Shoot/Wet)
+
+    CineFlow pulls cast data from your project's People page.
+  </Tab>
+  <Tab title="Dept Notes">
+    The Dept Notes tab provides a free-text notes field for each department (for example, Camera, Grip, Electric, Art, Sound). These notes appear in the department-specific section of the distributed callsheet.
+
+    You can also manage **walkie-talkie channel assignments** here — add a row for each department with the channel number and department name.
+  </Tab>
+</Tabs>
+
+## Sending callsheets by email
+
+When your callsheet is ready, send it directly to your crew from within CineFlow.
+
+<Steps>
+  <Step title="Publish the callsheet">
+    Click **Publish** in the toolbar. This locks a version of the callsheet and makes it ready to send.
+  </Step>
+  <Step title="Open the send dialog">
+    Click **Send email** in the toolbar.
+  </Step>
+  <Step title="Review recipients">
+    CineFlow pre-fills the recipient list with all crew members who have email addresses on file. Add or remove addresses as needed.
+  </Step>
+  <Step title="Send">
+    Click **Send**. Each recipient receives a personalised email with the callsheet and a link to view it in their browser.
+  </Step>
+</Steps>
+
+### Crew receipt confirmation
+
+CineFlow tracks whether each crew member has opened their callsheet email. Return to the Crew tab after sending to see receipt status alongside each crew member's record.
+
+## Versioning
+
+CineFlow stores a version history for every callsheet. Each time you publish, a new version is created automatically.
+
+Open the **Versions** panel from the toolbar to browse past versions. Click any version to preview what was sent to crew on that publish. This gives you a clear audit trail of what your team received and when.
+
+## Exporting as PDF
+
+To produce a print-ready callsheet, click **Export PDF** in the toolbar. The export dialog lets you choose layout options before downloading.
+
+<Warning>
+  PDF exports count against your plan's monthly limit. Free plans include 10 PDF exports per month; Solo plans include 100. Team and Pro plans have unlimited PDF exports. If you reach your limit, you can purchase a PDF add-on pack in **Settings → Billing**, or upgrade your plan.
+</Warning>
+
+## Sharing via link
+
+Share a read-only callsheet with anyone — even without a CineFlow account.
+
+<Steps>
+  <Step title="Open the share dialog">
+    Click **Share** in the toolbar.
+  </Step>
+  <Step title="Generate a link">
+    Click **Create link**. CineFlow produces a unique URL for this callsheet.
+  </Step>
+  <Step title="Distribute">
+    Copy the link and send it to your recipients. They can view the formatted callsheet in their browser without logging in.
+  </Step>
+  <Step title="Revoke">
+    Return to the share dialog and click **Revoke** to deactivate the link.
+  </Step>
+</Steps>
