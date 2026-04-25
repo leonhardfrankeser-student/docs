@@ -3,13 +3,13 @@ title: "Reconcile your gear list with AI assistance in CineFlow"
 description: "Let AI scan your equipment list for duplicates, normalize gear names for consistency, and suggest canonical spec values based on user data."
 ---
 
-Gear lists accumulate inconsistencies over time — especially when equipment is imported from a brief, added manually across different sessions, or contributed by multiple team members. Gear Reconcile uses AI to analyse your project's equipment list and surface three types of issues: duplicate items with different names, equipment names that don't match the standard catalog, and catalog items with conflicting spec values. You review every suggestion before anything changes.
+Gear lists accumulate inconsistencies over time, especially when equipment is imported from a brief, added manually across different sessions, or contributed by multiple team members. Gear Reconcile uses AI to analyse your project's equipment list and surface three types of issues: duplicate items with different names, equipment names that don't match the standard catalog, and catalog items with conflicting spec values. You review every suggestion before anything changes.
 
 ## What Gear Reconcile does
 
 | Action | What it does |
 |--------|-------------|
-| **Find duplicates** | Groups equipment items that likely refer to the same piece of gear — different spellings, abbreviations, or naming conventions |
+| **Find duplicates** | Groups equipment items that likely refer to the same piece of gear, different spellings, abbreviations, or naming conventions |
 | **Suggest canonical value** | Reviews conflicting spec values for a gear item and recommends the most accurate one |
 | **Summarize contributions** | Generates a plain-text summary of where team members agree and disagree on a gear item's specs |
 
@@ -25,7 +25,7 @@ When gear is imported from a brief or added at different times, the same piece o
     Click the **Reconcile with AI** button and select **Find duplicates**. CineFlow sends your current equipment list to the AI.
   </Step>
   <Step title="Review the duplicate clusters">
-    The AI returns groups of items it believes refer to the same piece of equipment. Each cluster includes a suggested canonical name and a confidence level — **high** means the items are almost certainly the same, **medium** means they're possibly the same and warrant a closer look.
+    The AI returns groups of items it believes refer to the same piece of equipment. Each cluster includes a suggested canonical name and a confidence level, **high** means the items are almost certainly the same, **medium** means they're possibly the same and warrant a closer look.
   </Step>
   <Step title="Accept or reject each cluster">
     For each cluster, decide whether to merge the items under the suggested canonical name or leave them as separate entries. No changes are made until you confirm.
@@ -33,7 +33,7 @@ When gear is imported from a brief or added at different times, the same piece o
 </Steps>
 
 <Note>
-  Items imported via Brief Import that were already matched and normalised are excluded from duplicate analysis — only unmatched items are checked.
+  Items imported via Brief Import that were already matched and normalised are excluded from duplicate analysis, only unmatched items are checked.
 </Note>
 
 ## How AI normalises gear names
@@ -48,7 +48,7 @@ The suggested canonical name is always presented as a suggestion. You make the f
 
 ## Suggesting the correct value for a contested spec
 
-When your gear list has conflicting information for the same item — different team members recorded different sensor sizes or weight figures for the same camera — you can ask the AI to recommend which value is most likely correct.
+When your gear list has conflicting information for the same item, different team members recorded different sensor sizes or weight figures for the same camera, you can ask the AI to recommend which value is most likely correct.
 
 <Steps>
   <Step title="Open the gear item with conflicting data">
@@ -66,12 +66,12 @@ When your gear list has conflicting information for the same item — different 
 </Steps>
 
 <Warning>
-  AI suggestions are based only on what your team has entered — the AI never invents values from external sources. Treat every suggestion as a starting point for your own judgement, not as a verified fact.
+  AI suggestions are based only on what your team has entered, the AI never invents values from external sources. Treat every suggestion as a starting point for your own judgement, not as a verified fact.
 </Warning>
 
 ## Summarising conflicting gear data
 
-For items with many conflicting entries, the **Summarize contributions** action generates a plain-text overview of where your team agrees and where they differ — without needing to compare every individual entry manually.
+For items with many conflicting entries, the **Summarize contributions** action generates a plain-text overview of where your team agrees and where they differ, without needing to compare every individual entry manually.
 
 <Steps>
   <Step title="Open the gear item">
@@ -91,10 +91,10 @@ Gear Reconcile is designed around a review step. The AI returns suggestions, and
 
 - **Duplicate clusters**: you choose whether to merge, which name to use, and which items to keep
 - **Spec value suggestions**: each suggestion includes a confidence level and a one-sentence explanation
-- **Contribution summaries**: read-only — no actions to confirm, just information to guide your review
+- **Contribution summaries**: read-only. No actions to confirm, just information to guide your review
 
 <Tip>
-  Run **Find duplicates** after any brief import. Brief Import normalises equipment names where it can, but items it couldn't confidently match are left as-is — those are the most likely candidates for duplicate entries.
+  Run **Find duplicates** after any brief import. Brief Import normalises equipment names where it can, but items it couldn't confidently match are left as-is, those are the most likely candidates for duplicate entries.
 </Tip>
 
 ## Powered by AI
