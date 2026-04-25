@@ -13,10 +13,7 @@
     "dark": "#10100E"
   },
   "navbar": {
-    "primary": {
-      "type": "github",
-      "href": "https://github.com/leonhardfrankeser-student/cineflowv5-lf"
-    },
+    
     "links": []
   },
   "navigation": {
